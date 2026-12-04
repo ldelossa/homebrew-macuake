@@ -1,6 +1,6 @@
 cask "macuake" do
-  version "0.3.6"
-  sha256 "d901afce7148d6c082c5317af1265acca1dd5ede31906651d38f090a373f95f7"
+  version "0.3.7"
+  sha256 "6b129fcf426521071c68e78e635c1b7729bf81f0e5b73c261444c0b227fdeece"
 
   url "https://github.com/ldelossa/macuake/releases/download/v#{version}/Macuake-arm64.zip"
   name "Macuake"
